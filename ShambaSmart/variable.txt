@@ -1,0 +1,80 @@
+﻿1.USER MANAGEMENT AND LOGIN
+
+Dim UseID As
+Dim UserID As Integer
+Dim Username As String
+Dim FullName As String
+Dim EmailAddress As String
+Dim PhoneNumber As String
+Dim PasswordHash As String
+Dim UserRole As String
+Dim RegistrationDate As Date
+Dim LastLoginDate As Date
+Dim IsUserActive As Boolean
+Dim LoginAttempts As Integer
+
+2.FARM INFORMATION
+
+Dim FarmID As Integer
+Dim FarmName As String
+Dim FarmOwner As String
+Dim FarmLocation As String
+Dim FarmCounty As String
+Dim FarmSize As Decimal
+Dim FarmType As String
+Dim FarmRegistrationNumber As String
+Dim FarmEstablishmentDate As Date
+Dim FarmDescription As String
+
+3.LAND AND SOIL MANAGEMENT
+
+Dim LandID As Integer
+Dim FieldName As String
+Dim FieldSize As Decimal
+Dim SoilType As String
+Dim SoilPH As Decimal
+Dim SoilFertility As String
+Dim SoilMoisture As Decimal
+Dim LandStatus As String
+Dim LastSoilTestDate As Date
+Dim LandLocation As String
+
+4.CROP MANAGEMENT
+
+Dim CropID As Integer
+Dim CropName As String
+Dim CropVariety As String
+Dim CropCategory As String
+Dim PlantingDate As Date
+Dim ExpectedHarvestDate As Date
+Dim ActualHarvestDate As Date
+Dim SeedQuantity As Decimal
+Dim CropArea As Decimal
+Dim FertilizerUsed As String
+Dim CropGrowthStage As String
+Dim CropHealthStatus As String
+Dim ExpectedYield As Decimal
+Dim ActualYield As Decimal
+
+5.IRRIGATION MANAGEMENT
+
+Dim IrrigationID As Integer
+Dim IrrigationMethod As String
+Dim WaterSource As String
+Dim WaterQuantity As Decimal
+Dim IrrigationDate As Date
+Dim IrrigationStartTime As String
+Dim IrrigationDuration As Decimal
+Dim IrrigationStatus As String
+Dim WaterCost As Decimal
+
+6.WEATHER MANAGEMENT
+
+Dim WeatherID As Integer
+Dim Temperature As Double
+Dim RainfallAmount As Decimal
+Dim HumidityLevel As Decimal
+Dim WeatherCondition As String
+Dim WindSpeed As Double
+Dim WeatherDate As Date
+Dim WeatherForecast As String
