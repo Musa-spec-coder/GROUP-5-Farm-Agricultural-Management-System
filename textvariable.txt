@@ -1,0 +1,84 @@
+ HARVEST MANAGEMENT
+
+Dim HarvestID As Integer           ' Stores the unique identification number of a harvest record
+Dim HarvestCropName As String      ' Stores the name of the crop harvested
+Dim HarvestDate As Date            ' Records the date harvesting took place
+Dim HarvestQuantity As Decimal     ' Stores the total quantity harvested
+Dim HarvestUnit As String          ' Specifies the unit used to measure harvested produce
+Dim HarvestQuality As String       ' Describes the overall quality of harvested produce
+Dim HarvestGrade As String         ' Stores the commercial grade of harvested produce
+Dim HarvestLocation As String      ' Stores the location where harvesting took place
+Dim HarvestLoss As Decimal         ' Records the quantity of produce lost during harvesting
+Dim HarvestStatus As String        ' Indicates whether harvesting is pending or completed
+
+' 14. STORAGE MANAGEMENT
+
+Dim StorageID As Integer           ' Stores the unique identification number of a storage facility
+Dim StorageName As String          ' Stores the name of the storage facility
+Dim StorageType As String          ' Identifies the type of storage facility
+Dim StorageCapacity As Decimal     ' Stores the maximum quantity the facility can hold
+Dim StoredQuantity As Decimal      ' Stores the current quantity of produce in storage
+Dim StorageLocation As String      ' Stores the physical location of the storage facility
+Dim StorageTemperature As Double   ' Records the temperature inside the storage facility
+Dim StorageDate As Date            ' Records the date produce was placed into storage
+Dim StorageCondition As String     ' Describes the condition of the storage facility
+Dim AvailableStorageSpace As Decimal ' Stores the remaining storage capacity
+
+' 15. SALES AND CUSTOMER MANAGEMENT
+
+Dim SaleID As Integer              ' Stores the unique identification number of a sales transaction
+Dim CustomerID As Integer          ' Stores the unique identification number of a customer
+Dim CustomerName As String         ' Stores the full name of the customer
+Dim CustomerPhone As String        ' Stores the customer's contact phone number
+Dim CustomerEmail As String        ' Stores the customer's email address
+Dim ProductName As String          ' Stores the name of the agricultural product sold
+Dim QuantitySold As Decimal        ' Stores the quantity of produce sold
+Dim SellingPrice As Decimal        ' Stores the selling price per unit of produce
+Dim TotalSaleAmount As Decimal     ' Stores the total amount charged for a sale
+Dim SaleDate As Date               ' Records the date the sale was made
+Dim PaymentMethod As String        ' Identifies the payment method used by the customer
+Dim PaymentStatus As String        ' Indicates whether payment is pending, partial or complete
+Dim OrderStatus As String          ' Indicates whether an order is pending, processed or delivered
+
+' 16. FINANCIAL MANAGEMENT
+
+Dim TransactionID As Integer       ' Stores the unique identification number of a financial transaction
+Dim ExpenseID As Integer           ' Stores the unique identification number of an expense
+Dim ExpenseCategory As String      ' Identifies the category of a farm expense
+Dim ExpenseDescription As String   ' Describes the details of an expense
+Dim ExpenseAmount As Decimal       ' Stores the amount of money spent
+Dim ExpenseDate As Date            ' Records the date the expense occurred
+Dim IncomeID As Integer            ' Stores the unique identification number of an income record
+Dim IncomeCategory As String       ' Identifies the category of farm income
+Dim IncomeAmount As Decimal        ' Stores the amount of money received
+Dim TransactionDate As Date        ' Records the date a financial transaction occurred
+Dim TotalIncome As Decimal         ' Stores the total income received by the farm
+Dim TotalExpenses As Decimal       ' Stores the total expenses incurred by the farm
+Dim NetProfit As Decimal           ' Stores the profit remaining after expenses are deducted
+Dim BudgetAmount As Decimal        ' Stores the allocated farm budget
+Dim RemainingBudget As Decimal     ' Stores the amount of budget remaining
+
+' 17. REPORT MANAGEMENT
+
+Dim ReportID As Integer            ' Stores the unique identification number of a report
+Dim ReportName As String           ' Stores the title or name of the report
+Dim ReportType As String           ' Identifies the type of report being generated
+Dim ReportDescription As String    ' Provides a description of the report
+Dim ReportStartDate As Date        ' Records the beginning date of the report period
+Dim ReportEndDate As Date          ' Records the ending date of the report period
+Dim ReportGenerationDate As Date   ' Records when the report was generated
+Dim GeneratedBy As String          ' Stores the name of the user who generated the report
+Dim ReportStatus As String         ' Indicates whether the report is generated or pending
+
+' 18. SYSTEM SETTINGS AND GENERAL VARIABLES
+
+Dim SystemName As String           ' Stores the official name of the application
+Dim SystemVersion As String        ' Stores the current version of the application
+Dim CurrentDate As Date            ' Stores the current system date
+Dim CurrentUser As String          ' Stores the username of the currently logged-in user
+Dim SearchKeyword As String        ' Stores the text entered when searching for records
+Dim SelectedRecordID As Integer    ' Stores the identification number of the selected record
+Dim IsDataSaved As Boolean         ' Indicates whether the current information has been saved
+Dim IsRecordDeleted As Boolean     ' Indicates whether a selected record has been deleted
+Dim NotificationMessage As String  ' Stores messages displayed to notify users
+Dim ErrorMessage As String         ' Stores error messages displayed by the application
