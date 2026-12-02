@@ -1,80 +1,79 @@
 ﻿1.USER MANAGEMENT AND LOGIN
 
-Dim UseID As
-Dim UserID As Integer
-Dim Username As String
-Dim FullName As String
-Dim EmailAddress As String
-Dim PhoneNumber As String
-Dim PasswordHash As String
-Dim UserRole As String
-Dim RegistrationDate As Date
-Dim LastLoginDate As Date
-Dim IsUserActive As Boolean
-Dim LoginAttempts As Integer
+Dim UserID As Integer        'Stores the unique identification number of each user
+Dim Username As String       ' Stores the username used to log into the system
+Dim FullName As String       ' Stores the full name of the registered user
+Dim EmailAddress As String   ' Stores the user's email address
+Dim PhoneNumber As String    ' Stores the user's contact phone number
+Dim PasswordHash As String   ' Stores the securely hashed user password
+Dim UserRole As String       ' Identifies the user's role, such as Admin or Farmer
+Dim RegistrationDate As Date  ' Records the date the user registered
+Dim LastLoginDate As Date     ' Records the user's most recent login date
+Dim IsUserActive As Boolean   ' Indicates whether the user account is active
+Dim LoginAttempts As Integer  ' Counts unsuccessful login attempts
 
 2.FARM INFORMATION
 
-Dim FarmID As Integer
-Dim FarmName As String
-Dim FarmOwner As String
-Dim FarmLocation As String
-Dim FarmCounty As String
-Dim FarmSize As Decimal
-Dim FarmType As String
-Dim FarmRegistrationNumber As String
-Dim FarmEstablishmentDate As Date
-Dim FarmDescription As String
+Dim FarmID As Integer               ' Stores the unique identification number of a farm
+Dim FarmName As String              ' Stores the official or registered farm name
+Dim FarmOwner As String             ' Stores the name of the farm owner
+Dim FarmLocation As String          ' Stores the physical location of the farm
+Dim FarmCounty As String            ' Stores the county where the farm is located
+Dim FarmSize As Decimal             ' Stores the total size of the farm in acres or hectares
+Dim FarmType As String              ' Identifies the type of farming practiced
+Dim FarmRegistrationNumber As String ' Stores the farm's registration number
+Dim FarmEstablishmentDate As Date    ' Stores the farm's registration number
+Dim FarmDescription As String        ' Records when the farm was established
 
 3.LAND AND SOIL MANAGEMENT
 
-Dim LandID As Integer
-Dim FieldName As String
-Dim FieldSize As Decimal
-Dim SoilType As String
-Dim SoilPH As Decimal
-Dim SoilFertility As String
-Dim SoilMoisture As Decimal
-Dim LandStatus As String
-Dim LastSoilTestDate As Date
-Dim LandLocation As String
+Dim LandID As Integer       ' Stores the unique identification number of a land section
+Dim FieldName As String     ' Stores the unique identification number of a land section
+Dim FieldSize As Decimal    ' Stores the size of an individual field
+Dim SoilType As String      ' Identifies the type of soil found on the land
+Dim SoilPH As Decimal       ' Stores the soil acidity or alkalinity level
+Dim SoilFertility As String ' Describes the fertility condition of the soil
+Dim SoilMoisture As Decimal  ' Stores the amount or percentage of moisture in the soil
+Dim LandStatus As String     ' Indicates whether the land is cultivated, vacant or resting
+Dim LastSoilTestDate As Date  ' Records the date of the most recent soil test
+Dim LandLocation As String    ' Records the date of the most recent soil test
 
 4.CROP MANAGEMENT
 
-Dim CropID As Integer
-Dim CropName As String
-Dim CropVariety As String
-Dim CropCategory As String
-Dim PlantingDate As Date
-Dim ExpectedHarvestDate As Date
-Dim ActualHarvestDate As Date
-Dim SeedQuantity As Decimal
-Dim CropArea As Decimal
-Dim FertilizerUsed As String
-Dim CropGrowthStage As String
-Dim CropHealthStatus As String
-Dim ExpectedYield As Decimal
-Dim ActualYield As Decimal
+Dim CropID As Integer           ' Stores the unique identification number of a crop record
+Dim CropName As String          ' Stores the name of the crop being cultivated
+Dim CropVariety As String       ' Stores the specific variety of the crop
+Dim CropCategory As String      ' Identifies the category of the crop
+Dim PlantingDate As Date         ' Records the date the crop was planted
+Dim ExpectedHarvestDate As Date  ' Records the estimated date of harvesting
+Dim ActualHarvestDate As Date    ' Records the actual date the crop was harvested
+Dim SeedQuantity As Decimal      ' Stores the quantity of seeds used for planting
+Dim CropArea As Decimal          ' Stores the land area allocated to the crop
+Dim FertilizerUsed As String     ' Stores the type of fertilizer applied to the crop
+Dim CropGrowthStage As String    ' Indicates the current growth stage of the crop
+Dim CropHealthStatus As String   ' Describes the health condition of the crop
+Dim ExpectedYield As Decimal     ' Stores the estimated crop production quantity
+Dim ActualYield As Decimal       ' Stores the actual quantity of crops harvested
 
 5.IRRIGATION MANAGEMENT
 
-Dim IrrigationID As Integer
-Dim IrrigationMethod As String
-Dim WaterSource As String
-Dim WaterQuantity As Decimal
-Dim IrrigationDate As Date
-Dim IrrigationStartTime As String
-Dim IrrigationDuration As Decimal
-Dim IrrigationStatus As String
-Dim WaterCost As Decimal
+Dim IrrigationID As Integer      ' Stores the unique identification number of an irrigation record
+Dim IrrigationMethod As String   ' Stores the irrigation technique used
+Dim WaterSource As String        ' Identifies the source of irrigation water
+Dim WaterQuantity As Decimal     ' Stores the quantity of water used for irrigation
+Dim IrrigationDate As Date       ' Records the date irrigation was carried out
+Dim IrrigationStartTime As String ' Stores the time irrigation started
+Dim IrrigationDuration As Decimal ' Stores the duration of the irrigation activity
+Dim IrrigationStatus As String    ' Indicates whether irrigation is pending, ongoing or completed
+Dim WaterCost As Decimal          ' Stores the cost of water used for irrigation
 
 6.WEATHER MANAGEMENT
 
-Dim WeatherID As Integer
-Dim Temperature As Double
-Dim RainfallAmount As Decimal
-Dim HumidityLevel As Decimal
-Dim WeatherCondition As String
-Dim WindSpeed As Double
-Dim WeatherDate As Date
-Dim WeatherForecast As String
+Dim WeatherID As Integer         ' Stores the unique identification number of a weather record
+Dim Temperature As Double        ' Stores the recorded environmental temperature
+Dim RainfallAmount As Decimal    ' Stores the amount of rainfall received
+Dim HumidityLevel As Decimal     ' Stores the percentage of atmospheric humidity
+Dim WeatherCondition As String   ' Describes the weather condition, such as sunny or rainy
+Dim WindSpeed As Double          ' Stores the recorded wind speed
+Dim WeatherDate As Date           ' Records the date of the weather observation
+Dim WeatherForecast As String     ' Stores the expected future weather conditions
