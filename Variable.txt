@@ -1,0 +1,86 @@
+ 7. LIVESTOCK MANAGEMENT
+
+Dim AnimalID As Integer            ' Stores the unique identification number of an animal
+Dim AnimalName As String           ' Stores the name assigned to an animal
+Dim AnimalType As String           ' Identifies the animal type, such as cattle, sheep or poultry
+Dim AnimalBreed As String          ' Stores the breed of the animal
+Dim AnimalGender As String         ' Records whether the animal is male or female
+Dim AnimalAge As Integer           ' Stores the age of the animal in years
+Dim AnimalWeight As Decimal        ' Stores the animal's weight in kilograms
+Dim AnimalDateOfBirth As Date      ' Records the animal's date of birth
+Dim AnimalPurchaseDate As Date     ' Records the date the animal was purchased
+Dim AnimalPurchasePrice As Decimal ' Stores the purchase price of the animal
+Dim AnimalHealthStatus As String   ' Describes the current health condition of the animal
+Dim AnimalProductionStatus As String ' Records the animal's production condition
+Dim AnimalIdentificationNumber As String ' Stores the animal's identification tag number
+
+ 8. ANIMAL HEALTH MANAGEMENT
+
+Dim HealthRecordID As Integer      ' Stores the unique identification number of a health record
+Dim AnimalHealthID As Integer      ' Links a health record to a particular animal
+Dim DiseaseName As String          ' Stores the name of the disease affecting an animal
+Dim Symptoms As String             ' Describes the symptoms observed in the animal
+Dim Diagnosis As String            ' Stores the veterinarian's diagnosis
+Dim TreatmentGiven As String       ' Describes the treatment administered
+Dim MedicationName As String       ' Stores the name of the medication used
+Dim VaccinationDate As Date        ' Records the date an animal received vaccination
+Dim NextVaccinationDate As Date     ' Records the next scheduled vaccination date
+Dim VeterinarianName As String     ' Stores the name of the attending veterinarian
+Dim TreatmentCost As Decimal       ' Stores the cost of treating the animal
+Dim HealthRecordDate As Date       ' Records when the animal health information was entered
+
+ 9. ANIMAL FEEDING MANAGEMENT
+
+Dim FeedingID As Integer           ' Stores the unique identification number of a feeding record
+Dim FeedType As String             ' Identifies the type of animal feed provided
+Dim FeedQuantity As Decimal        ' Stores the quantity of feed given to animals
+Dim FeedingFrequency As Integer    ' Records how many times animals are fed per day
+Dim FeedingDate As Date            ' Records the date feeding took place
+Dim FeedingCost As Decimal         ' Stores the cost of animal feed
+Dim FeedSupplier As String         ' Stores the name of the animal feed supplier
+Dim FeedStockLevel As Decimal      ' Stores the quantity of animal feed remaining in stock
+
+ 10. INVENTORY AND STOCK MANAGEMENT
+
+Dim InventoryID As Integer         ' Stores the unique identification number of an inventory item
+Dim ItemName As String             ' Stores the name of the stock item
+Dim ItemCategory As String         ' Identifies the category of the inventory item
+Dim ItemDescription As String     ' Provides additional details about the stock item
+Dim ItemQuantity As Decimal        ' Stores the available quantity of an inventory item
+Dim UnitOfMeasurement As String    ' Specifies the unit used to measure an item
+Dim MinimumStockLevel As Decimal   ' Stores the minimum quantity allowed before restocking
+Dim MaximumStockLevel As Decimal   ' Stores the maximum quantity of an item to be stored
+Dim UnitPrice As Decimal           ' Stores the price of one unit of an inventory item
+Dim TotalStockValue As Decimal     ' Stores the total monetary value of available stock
+Dim SupplierName As String         ' Stores the name of the supplier
+Dim StockPurchaseDate As Date      ' Records the date the stock item was purchased
+Dim ExpiryDate As Date             ' Records the expiration date of an inventory item
+Dim StockStatus As String          ' Indicates whether stock is sufficient, low or out of stock
+Dim IsStockAvailable As Boolean    ' Indicates whether the item is currently available
+
+ 11. EMPLOYEE MANAGEMENT
+
+Dim EmployeeID As Integer          ' Stores the unique identification number of an employee
+Dim EmployeeName As String         ' Stores the full name of the farm employee
+Dim EmployeePhone As String        ' Stores the employee's contact phone number
+Dim EmployeeEmail As String        ' Stores the employee's email address
+Dim EmployeeAddress As String      ' Stores the employee's residential address
+Dim EmployeePosition As String     ' Stores the employee's job title or responsibility
+Dim EmployeeSalary As Decimal      ' Stores the employee's salary amount
+Dim EmploymentDate As Date         ' Records the date the employee was hired
+Dim EmploymentStatus As String     ' Indicates whether the employee is active or inactive
+Dim WorkingHours As Decimal        ' Stores the number of hours worked
+
+ 12. MACHINERY AND EQUIPMENT MANAGEMENT
+
+Dim EquipmentID As Integer         ' Stores the unique identification number of equipment
+Dim EquipmentName As String        ' Stores the name of the farm equipment
+Dim EquipmentType As String        ' Identifies the category of equipment
+Dim EquipmentBrand As String       ' Stores the equipment manufacturer or brand
+Dim EquipmentPurchaseDate As Date  ' Records when the equipment was purchased
+Dim EquipmentPurchaseCost As Decimal ' Stores the purchase cost of equipment
+Dim EquipmentCondition As String   ' Describes the physical condition of the equipment
+Dim EquipmentStatus As String      ' Indicates whether equipment is available or in use
+Dim LastMaintenanceDate As Date    ' Records the most recent equipment maintenance date
+Dim NextMaintenanceDate As Date   ' Records the next scheduled maintenance date
+Dim MaintenanceCost As Decimal     ' Stores the cost of equipment maintenance
